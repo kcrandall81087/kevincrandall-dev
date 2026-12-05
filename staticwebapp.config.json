@@ -1,0 +1,10 @@
+{
+  "routes": [
+    {
+      "route": "/resources/*",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
+      }
+    }
+  ]
+}
