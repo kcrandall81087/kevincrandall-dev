@@ -9,6 +9,13 @@
       }
     },
     {
+      "route": "/resources/2xltv.apk",
+      "headers": {
+        "Cache-Control": "no-cache",
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
+      }
+    },
+    {
       "route": "/resources/*",
       "headers": {
         "X-Robots-Tag": "noindex, nofollow, noarchive"
