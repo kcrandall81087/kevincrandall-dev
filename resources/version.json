@@ -1,6 +1,6 @@
 {
-    "versionCode":  21,
-    "versionName":  "1.10.3",
-    "apk":  "StreamTV-1.10.3.apk",
-    "notes":  "Login keyboard fix"
+    "versionCode":  22,
+    "versionName":  "1.11.0",
+    "apk":  "StreamTV-1.11.0.apk",
+    "notes":  "Parental controls: protect categories with a PIN"
 }
