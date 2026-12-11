@@ -1,6 +1,6 @@
 {
-    "versionCode":  25,
-    "versionName":  "1.13.0",
-    "apk":  "StreamTV-1.13.0.apk",
-    "notes":  "New 2XL logo: app icon, TV banner, loading screen, sign-in and home screen"
+    "versionCode":  26,
+    "versionName":  "1.14.0",
+    "apk":  "StreamTV-1.14.0.apk",
+    "notes":  "Low-memory mode switch in Settings"
 }
