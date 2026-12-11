@@ -1,6 +1,6 @@
 {
-    "versionCode":  24,
-    "versionName":  "1.12.1",
-    "apk":  "StreamTV-1.12.1.apk",
-    "notes":  "Low-memory mode for older devices, a Diagnostics screen in Settings, and stuck channels now restart themselves"
+    "versionCode":  25,
+    "versionName":  "1.13.0",
+    "apk":  "StreamTV-1.13.0.apk",
+    "notes":  "New 2XL logo: app icon, TV banner, loading screen, sign-in and home screen"
 }
