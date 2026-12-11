@@ -1,6 +1,6 @@
 {
-    "versionCode":  22,
-    "versionName":  "1.11.0",
-    "apk":  "StreamTV-1.11.0.apk",
-    "notes":  "Parental controls: protect categories with a PIN"
+    "versionCode":  24,
+    "versionName":  "1.12.1",
+    "apk":  "StreamTV-1.12.1.apk",
+    "notes":  "Low-memory mode for older devices, a Diagnostics screen in Settings, and stuck channels now restart themselves"
 }
