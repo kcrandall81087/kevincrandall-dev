@@ -16,6 +16,13 @@
       }
     },
     {
+      "route": "/resources/logos/*",
+      "headers": {
+        "Cache-Control": "public, max-age=604800",
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
+      }
+    },
+    {
       "route": "/resources/*",
       "headers": {
         "X-Robots-Tag": "noindex, nofollow, noarchive"
