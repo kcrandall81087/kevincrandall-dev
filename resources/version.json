@@ -1,6 +1,6 @@
 {
-    "versionCode":  26,
-    "versionName":  "1.14.0",
-    "apk":  "StreamTV-1.14.0.apk",
-    "notes":  "Low-memory mode switch in Settings"
+    "versionCode":  27,
+    "versionName":  "1.14.1",
+    "apk":  "StreamTV-1.14.1.apk",
+    "notes":  "Fixes sound with a frozen picture (the app now restarts the video by itself), and Diagnostics now remembers recent problems."
 }
