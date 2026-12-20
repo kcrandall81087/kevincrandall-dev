@@ -9,6 +9,11 @@ on:
     branches:
       - main
 
+# Only production shares a lock. Each PR event keeps its independent run.
+concurrency:
+  group: ${{ github.event_name == 'push' && 'azure-swa-production' || format('azure-swa-pr-{0}-{1}-{2}', github.event.action, github.run_id, github.run_attempt) }}
+  cancel-in-progress: false
+
 jobs:
   build_and_deploy_job:
     if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
@@ -17,8 +22,14 @@ jobs:
     steps:
       - uses: actions/checkout@v3
         with:
+          # Resolve main after acquiring the production lock; queued runs may start out of order.
+          # An empty ref preserves the event-specific checkout for PR previews.
+          ref: ${{ github.event_name == 'push' && 'refs/heads/main' || '' }}
           submodules: true
           lfs: false
+      - name: Record production revision
+        if: github.event_name == 'push'
+        run: echo "Deploying main revision $(git rev-parse HEAD) (triggered by $GITHUB_SHA)"
       - name: Build And Deploy
         id: builddeploy
         uses: Azure/static-web-apps-deploy@v1
