@@ -1,6 +1,6 @@
 {
-    "versionCode":  27,
-    "versionName":  "1.14.1",
-    "apk":  "StreamTV-1.14.1.apk",
-    "notes":  "Fixes sound with a frozen picture (the app now restarts the video by itself), and Diagnostics now remembers recent problems."
+    "versionCode":  28,
+    "versionName":  "1.14.2",
+    "apk":  "StreamTV-1.14.2.apk",
+    "notes":  "Fixes choppy video on some boxes after a brief picture freeze."
 }
