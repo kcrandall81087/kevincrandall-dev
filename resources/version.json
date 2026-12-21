@@ -1,6 +1,6 @@
 {
-    "versionCode":  28,
-    "versionName":  "1.14.2",
-    "apk":  "StreamTV-1.14.2.apk",
-    "notes":  "Fixes choppy video on some boxes after a brief picture freeze."
+    "versionCode":  29,
+    "versionName":  "1.14.3",
+    "apk":  "StreamTV-1.14.3.apk",
+    "notes":  "Fixes a picture freeze on some Fire TV Stick 4K devices."
 }
