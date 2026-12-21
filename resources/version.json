@@ -1,6 +1,6 @@
 {
-    "versionCode":  29,
-    "versionName":  "1.14.3",
-    "apk":  "StreamTV-1.14.3.apk",
-    "notes":  "Fixes a picture freeze on some Fire TV Stick 4K devices."
+    "versionCode":  30,
+    "versionName":  "1.15.0",
+    "apk":  "StreamTV-1.15.0.apk",
+    "notes":  "New opening animation. Settings \u003e Opening animation turns it off."
 }
