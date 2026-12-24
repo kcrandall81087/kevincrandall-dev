@@ -1,6 +1,6 @@
 {
-    "versionCode":  30,
-    "versionName":  "1.15.0",
-    "apk":  "StreamTV-1.15.0.apk",
-    "notes":  "New opening animation. Settings \u003e Opening animation turns it off."
+    "versionCode":  31,
+    "versionName":  "1.15.1",
+    "apk":  "StreamTV-1.15.1.apk",
+    "notes":  "Smoother recovery when a picture freezes or a channel drops"
 }
