@@ -1,6 +1,6 @@
 {
-    "versionCode":  31,
-    "versionName":  "1.15.1",
-    "apk":  "StreamTV-1.15.1.apk",
-    "notes":  "Smoother recovery when a picture freezes or a channel drops"
+    "versionCode":  34,
+    "versionName":  "1.16.2",
+    "apk":  "StreamTV-1.16.2.apk",
+    "notes":  "New TV guide with a time grid, reorderable favorites, and an easier options menu"
 }
