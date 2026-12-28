@@ -1,6 +1,6 @@
 {
-    "versionCode":  35,
-    "versionName":  "1.16.3",
-    "apk":  "StreamTV-1.16.3.apk",
-    "notes":  "Holiday opening animation, Dec 15 to Jan 5"
+    "versionCode":  36,
+    "versionName":  "1.16.4",
+    "apk":  "StreamTV-1.16.4.apk",
+    "notes":  "Fix for older devices that freeze or stutter, plus a new Reset video decoder option in Settings"
 }
