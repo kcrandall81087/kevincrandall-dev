@@ -1,6 +1,6 @@
 {
-    "versionCode":  38,
-    "versionName":  "1.17.1",
-    "apk":  "StreamTV-1.17.1.apk",
-    "notes":  "A new, easier-to-read Settings screen with switches and choices, plus a Restore default settings option"
+    "versionCode":  40,
+    "versionName":  "1.18.1",
+    "apk":  "StreamTV-1.18.1.apk",
+    "notes":  "New: service messages. If we ever have an outage or news, a short notice now shows in the app."
 }
