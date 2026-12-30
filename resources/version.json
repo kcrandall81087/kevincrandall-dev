@@ -1,6 +1,6 @@
 {
-    "versionCode":  36,
-    "versionName":  "1.16.4",
-    "apk":  "StreamTV-1.16.4.apk",
-    "notes":  "Fix for older devices that freeze or stutter, plus a new Reset video decoder option in Settings"
+    "versionCode":  38,
+    "versionName":  "1.17.1",
+    "apk":  "StreamTV-1.17.1.apk",
+    "notes":  "A new, easier-to-read Settings screen with switches and choices, plus a Restore default settings option"
 }
