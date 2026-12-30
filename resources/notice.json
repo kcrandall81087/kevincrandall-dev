@@ -1,0 +1,7 @@
+{
+  "id": "2026-12-30-test",
+  "level": "info",
+  "title": "Test",
+  "message": "This is a test of the new notice banner. Nothing is wrong.",
+  "until": "2026-12-31T03:00:00Z"
+}
