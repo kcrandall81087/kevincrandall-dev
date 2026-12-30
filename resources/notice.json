@@ -1,7 +1,6 @@
 {
-  "id": "2026-12-30-test",
-  "level": "info",
-  "title": "Test",
-  "message": "This is a test of the new notice banner. Nothing is wrong.",
-  "until": "2026-12-31T03:00:00Z"
+  "id": "2026-12-30-outage",
+  "level": "outage",
+  "title": "Service notice",
+  "message": "We are aware of an issue affecting live TV and are working to resolve it. This message will be updated once service is restored."
 }
