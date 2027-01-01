@@ -1,6 +1,7 @@
 {
-  "id": "2026-12-30-outage",
-  "level": "outage",
-  "title": "Service notice",
-  "message": "We are aware of an issue affecting live TV and are working to resolve it. This message will be updated once service is restored."
+  "id": "2027-01-01-recovering",
+  "level": "info",
+  "title": "Service update",
+  "message": "Services are coming back online and returning to 100%. Please bear with us as everything comes back. Thank you for your patience.",
+  "until": "2027-01-02T19:40:00Z"
 }
